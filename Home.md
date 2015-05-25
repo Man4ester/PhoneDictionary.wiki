@@ -16,3 +16,5 @@ Eclipse is the main IDE, that we are using in our every day work. We love it :) 
 <br>2. Choose Java -> Code Style -> Formatter preference.
 <br>3. Click _'Import'_ and search in the _PhoneDictionary/config-source/_ folder file **eclipse-java-google-style.xml**
 <br>4. Click _Ok_ and you should restart eclipse if it is necessary.
+
+For hibernate configuration inside /resources/hibernate.cfg.xml
