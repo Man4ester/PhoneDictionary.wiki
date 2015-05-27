@@ -2,6 +2,19 @@ Welcome to the **PhoneDictionary** wiki!
 Here you can find the best way how to work with the project.
 
 # Developer configurations
+##Git configurations
+###Steps to initial git
+In the folder with project you should call the following code to initial local git configuration:
+<br>``git config --local user.email "your_email"``
+<br>where ``your_email`` will be your identifier for the project
+## SQL configurations
+### New scripts
+* All new scripts must be created in the ``sql-files`` folder and file name must ends with ".sql" suffix.
+* All lines started with "#" will be ignored to run in the SQL.
+
+### Run migration
+SQL database schema will be automatic created if you will call the following command in the *PhoneDictionary" folder
+<br>``gradle -q updateDB``
 ## IDE's
 ### Eclipse IDE
 <br>
