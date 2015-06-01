@@ -16,8 +16,8 @@ CONVENTIONS:
 14. branch configurations:
 <br>* all spaces rewrites with '_';
 <br>* if a modification
-<br>>- adding new functionality, the branch should starts with 'feature/#number ticket + ticket title';
-<br>- fixing old functionality, the branch should starts with 'bugfix/#number ticket + ticket title';
+<br>  > adding new functionality, the branch should starts with 'feature/#number ticket + ticket title';
+<br>  > fixing old functionality, the branch should starts with 'bugfix/#number ticket + ticket title';
 <br>* all commits should contains shot description;
 <br>* all titles should starts with number of the ticket;
 <br>* author of the request doesn't have permissions to merge his modifications;
