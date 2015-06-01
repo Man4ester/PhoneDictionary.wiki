@@ -3,19 +3,19 @@ CONVENTIONS:
 1. separate words in the names of methods, classes and variables by lowercase and uppercase without '_';
 2. names in the database writes with lowercase and uppercase without '_';
 3. methods MUST BE SHORT (less than 20 lines)
-don't repeat your self;
-documentation of your code;
-use patterns;
-getters and setters always located under all methods;
-static fields and methods located at the beginning;
-all static fields writes with UPPERCASE;
-all interfaces should starts with I*Service;
-all services should be the same like interfaces but without first 'I';
-public interfaces and models must be in the 'phone-interfaces' project;
-all services and not public interfaces and models must be in the 'phone' project;
-branch configurations:
-all spaces rewrites with '_';
-if a modification
+4. don't repeat your self;
+5. documentation of your code;
+6. use patterns;
+7. getters and setters always located under all methods;
+8. static fields and methods located at the beginning;
+9. all static fields writes with UPPERCASE;
+10.all interfaces should starts with I*Service;
+11.all services should be the same like interfaces but without first 'I';
+12.public interfaces and models must be in the 'phone-interfaces' project;
+13.all services and not public interfaces and models must be in the 'phone' project;
+14.branch configurations:
+* all spaces rewrites with '_';
+* if a modification
 adding new functionality, the branch should starts with 'feature/#number ticket + ticket title';
 fixing old functionality, the branch should starts with 'bugfix/#number ticket + ticket title';
 all commits should contains shot description;
