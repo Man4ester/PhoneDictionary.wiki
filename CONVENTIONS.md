@@ -14,10 +14,10 @@ CONVENTIONS:
 12. public interfaces and models must be in the 'phone-interfaces' project;
 13. all services and not public interfaces and models must be in the 'phone' project;
 14. branch configurations:
-<br>* * all spaces rewrites with '_';
-if a modification
+<br>* all spaces rewrites with '_';
+<br>* if a modification
 adding new functionality, the branch should starts with 'feature/#number ticket + ticket title';
 fixing old functionality, the branch should starts with 'bugfix/#number ticket + ticket title';
-all commits should contains shot description;
-all titles should starts with number of the ticket;
-author of the request doesn't have permissions to merge his modifications;
+<br>* all commits should contains shot description;
+<br>* all titles should starts with number of the ticket;
+<br>* author of the request doesn't have permissions to merge his modifications;
