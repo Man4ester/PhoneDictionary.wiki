@@ -1,6 +1,6 @@
 CONVENTIONS:
 
-separate words in the names of methods, classes and variables by lowercase and uppercase without '_';
+*separate words in the names of methods, classes and variables by lowercase and uppercase without '_';
 names in the database writes with lowercase and uppercase without '_';
 methods MUST BE SHORT (less than 20 lines)
 don't repeat your self;
