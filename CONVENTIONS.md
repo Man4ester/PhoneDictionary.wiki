@@ -9,13 +9,13 @@ CONVENTIONS:
 7. getters and setters always located under all methods;
 8. static fields and methods located at the beginning;
 9. all static fields writes with UPPERCASE;
-10.all interfaces should starts with I*Service;
-11.all services should be the same like interfaces but without first 'I';
-12.public interfaces and models must be in the 'phone-interfaces' project;
-13.all services and not public interfaces and models must be in the 'phone' project;
-14.branch configurations:
-* all spaces rewrites with '_';
-* if a modification
+10. all interfaces should starts with I*Service;
+11. all services should be the same like interfaces but without first 'I';
+12. public interfaces and models must be in the 'phone-interfaces' project;
+13. all services and not public interfaces and models must be in the 'phone' project;
+14. branch configurations:
+<br>all spaces rewrites with '_';
+if a modification
 adding new functionality, the branch should starts with 'feature/#number ticket + ticket title';
 fixing old functionality, the branch should starts with 'bugfix/#number ticket + ticket title';
 all commits should contains shot description;
