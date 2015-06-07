@@ -33,3 +33,7 @@ Eclipse is the main IDE, that we are using in our every day work. We love it :) 
 For hibernate configuration inside /resources/hibernate.cfg.xml
 
 ## Spring Boot instruction
+* gradle version must be 2.3 + (version).
+* for starting need execute(from 'phone' folder): gradle build && java -jar build/libs/phone-0.0.1.jar. 
+After that must be last line 'websocketContainerCustomizer'. There is no any message like 'all is ok.'
+* for checking result: http://localhost:8080/(browser) or 'curl localhost:8080' (Linux command line). You should see message 'Greetings from Spring Boot!'
