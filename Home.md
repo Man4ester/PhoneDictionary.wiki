@@ -31,3 +31,5 @@ Eclipse is the main IDE, that we are using in our every day work. We love it :) 
 <br>4. Click _Ok_ and you should restart eclipse if it is necessary.
 
 For hibernate configuration inside /resources/hibernate.cfg.xml
+
+## Spring Boot instruction
