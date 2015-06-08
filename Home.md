@@ -38,7 +38,5 @@ For hibernate configuration inside /resources/hibernate.cfg.xml
  * gradle build 
  * java -jar build/libs/phone-0.0.1.jar.
  * or: gradle bootRun
-<br>
-***
-After that must be last line 'websocketContainerCustomizer'. There is no any message like 'all is ok.'
+<br>After that must be last line 'websocketContainerCustomizer'. There is no any message like 'all is ok.'
 * for checking result: http://localhost:8080/(browser) or 'curl localhost:8080' (Linux command line). You should see message 'Greetings from Spring Boot!'
